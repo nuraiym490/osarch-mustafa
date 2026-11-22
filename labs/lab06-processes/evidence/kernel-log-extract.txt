@@ -1,0 +1,13 @@
+$ Journalctl-k | grep -1E "oom out of memory killed process"
+
+Nov 22 17:47:59 nuraiym490 kernel: e1000: ens33 NIC Link is Down
+
+Nov 22 17:48:05 nuraiym490 kernel: e1000: ens33 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: None
+
+Nov 22 17:48:20 nuraiym490 kernel: e1000: ens33 NIC Link is Down
+
+Nov 22 17:48:26 nuraiym490 kernel: e1000: ens33 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: None
+
+Nov 22 17:58:40 nuraiym490 kernel: e1000: ens33 NIC Link is Down
+
+Nov 22 17:58:46 nuraiym490 kernel: e1000: ens33 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: None

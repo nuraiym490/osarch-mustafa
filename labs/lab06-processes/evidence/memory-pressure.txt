@@ -1,0 +1,19 @@
+#BEFORE
+	total	used	free	shared	buff/cache	available
+Mem:	5.2Gi	582Mi	582Mi	 1.6Mi	663Mi	        4.7Gi		
+Swap:	0B	0B	0B
+
+
+NAME TYPE SIZE USED PRIO
+/swapfile file 1024M 0B - 1
+
+#DURING
+	total	used	free	shared	buff/cache	available
+Mem:	5.2Gi	5.1Gi	129Mi	 1.7Mi	260Mi      	140Mi
+Swap:	1.0Gi	992Ki	1.0Gi
+
+#AFTER
+
+	total	used	free	shared	byff/cache	available
+Mem:	5.2Gi	618Mi	4.6Gi	1.6Mi	241Mi		4.6Gi
+Swap:	1.0Gi	5.1Mi	1.0Gi
