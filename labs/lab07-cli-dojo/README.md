@@ -33,18 +33,9 @@ type C:\dojo\errors.txt | 23:30 |
 | 16 | List only processes using more than 50 MB of memory | tasklist /FI "memusage gt 51200" | 36:30 |
 | 17 | Find the process listening on TCP port 135 (name, not just PID) | netstat -ano | findstr ":135" | findstr LISTENING
 tasklist /fi "pid eq 1392"| 40:46 |
-| 18 | Make dojo.test resolve to 127.0.0.1, prove with ping, undo, prove again | echo 127.0.0.1 dojo.test >> C:\Windows\System32\drivers\etc\hosts
-ping -n 1 dojo.test
-findstr /v "dojo.test" C:\Windows\System32\drivers\etc\hosts > C:\dojo\hosts.tmp
-copy /y C:\dojo\hosts.tmp C:\Windows\System32\drivers\etc\hosts
-ipconfig /flushdns
-ping -n 1 dojo.test| 45:59 |
+| 18 | Make dojo.test resolve to 127.0.0.1, prove with ping, undo, prove again | echo 127.0.0.1 dojo.test >> C:\Windows\System32\drivers\etc\hosts ping -n 1 dojo.test findstr /v "dojo.test" C:\Windows\System32\drivers\etc\hosts > C:\dojo\hosts.tmp copy /y C:\dojo\hosts.tmp C:\Windows\System32\drivers\etc\hosts ipconfig /flushdns ping -n 1 dojo.test| 45:59 |
 | 19 | List every file under C:\dojo with path and size in bytes | for /r C:\dojo %f in (*) do @echo %f %~zf | 49:30 |
-| 20 | Mirror logs to backup\logs with a log file; add file, mirror; delete it, mirror; mirror again; print exit codes | robocopy C:\dojo\logs C:\dojo\backup\logs /MIR /LOG+:C:\dojo\robocopy.log
-echo run 1 exit code: %errorlevel%
-echo run 2 exit code: %errorlevel%
-echo run 3 exit code: %errorlevel%
-echo run 4 exit code: %errorlevel% | 58:44 |
+| 20 | Mirror logs to backup\logs with a log file; add file, mirror; delete it, mirror; mirror again; print exit codes | robocopy C:\dojo\logs C:\dojo\backup\logs /MIR /LOG+:C:\dojo\robocopy.log echo run 1 exit code: %errorlevel% echo run 2 exit code: %errorlevel% echo run 3 exit code: %errorlevel% echo run 4 exit code: %errorlevel% | 58:44 |
 ## What did not work the first time
 At least one thing. What I saw, what it turned out to be, what I did about it.
 "Џ®¤Ї ЇЄ  Ё«Ё д ©« C:\dojo\logs\old г¦Ґ бгйҐбвўгҐв.
