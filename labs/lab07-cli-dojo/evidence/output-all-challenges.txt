@@ -1,0 +1,414 @@
+===== #01 ===== 
+C:\Users\HP\Documents\GitHub\osarch-mustafa\labs\lab07-cli-dojo
+===== #02 ===== 
+desktop-tmr0l2e\hp
+DESKTOP-TMR0L2E
+===== #03 ===== 
+A subdirectory or file C:\dojo\logs\old already exists.
+Error occurred while processing: C:\dojo\logs\old.
+A subdirectory or file C:\dojo\backup already exists.
+Error occurred while processing: C:\dojo\backup.
+===== #04 ===== 
+dojo started 
+20:33:03,05
+===== #05 ===== 
+C:\Windows\System32\PING.EXE
+===== #06 ===== 
+   IPv4 Address. . . . . . . . . . . : 26.184.105.78
+   Default Gateway . . . . . . . . . : 26.0.0.1
+   IPv4 Address. . . . . . . . . . . : 192.168.114.1
+   Default Gateway . . . . . . . . . : 
+   IPv4 Address. . . . . . . . . . . : 192.168.5.1
+   Default Gateway . . . . . . . . . : 
+   IPv4 Address. . . . . . . . . . . : 10.237.30.2
+   Default Gateway . . . . . . . . . : fe80::9454:d4ff:fe90:9816%21
+   Default Gateway . . . . . . . . . : 
+===== #07 ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0          8 K
+System                           4 Services                   0      4 112 K
+Secure System                  236 Services                   0     68 732 K
+Registry                       280 Services                   0     44 236 K
+smss.exe                       944 Services                   0      1 544 K
+csrss.exe                     1452 Services                   0      7 472 K
+wininit.exe                   1680 Services                   0      9 432 K
+services.exe                  1800 Services                   0     18 716 K
+LsaIso.exe                    1844 Services                   0      3 828 K
+lsass.exe                     1852 Services                   0     32 980 K
+svchost.exe                   1984 Services                   0     42 912 K
+fontdrvhost.exe               2004 Services                   0      4 060 K
+svchost.exe                   1436 Services                   0     23 160 K
+svchost.exe                   1868 Services                   0     13 776 K
+svchost.exe                   2264 Services                   0     10 944 K
+svchost.exe                   2272 Services                   0      6 904 K
+amdpmfservice.exe             2292 Services                   0      7 860 K
+svchost.exe                   2480 Services                   0     14 128 K
+svchost.exe                   2488 Services                   0     13 784 K
+svchost.exe                   2496 Services                   0     16 424 K
+svchost.exe                   2588 Services                   0     23 104 K
+svchost.exe                   2592 Services                   0     11 952 K
+svchost.exe                   2628 Services                   0      7 352 K
+svchost.exe                   2764 Services                   0      7 980 K
+svchost.exe                   2772 Services                   0     15 244 K
+svchost.exe                   2776 Services                   0     14 068 K
+svchost.exe                   2980 Services                   0     11 072 K
+svchost.exe                   2992 Services                   0     13 288 K
+svchost.exe                   3000 Services                   0     31 020 K
+svchost.exe                   2408 Services                   0     11 052 K
+svchost.exe                   3300 Services                   0     11 292 K
+svchost.exe                   3476 Services                   0     14 400 K
+OmenCap.exe                   3580 Services                   0     10 588 K
+NVDisplay.Container.exe       3660 Services                   0     38 832 K
+atiesrxx.exe                  3740 Services                   0     15 052 K
+amdfendrsr.exe                3748 Services                   0      9 452 K
+svchost.exe                   3760 Services                   0     20 048 K
+svchost.exe                   3940 Services                   0     19 608 K
+svchost.exe                   3936 Services                   0     10 280 K
+svchost.exe                   3952 Services                   0      7 460 K
+svchost.exe                   4036 Services                   0     22 224 K
+Memory Compression            4056 Services                   0    658 076 K
+svchost.exe                   3172 Services                   0     11 724 K
+svchost.exe                   3712 Services                   0     11 112 K
+AppHelperCap.exe              3704 Services                   0     30 824 K
+NetworkCap.exe                3860 Services                   0     29 996 K
+TouchpointAnalyticsClient     3816 Services                   0     69 588 K
+svchost.exe                   3868 Services                   0     10 116 K
+SysInfoCap.exe                3800 Services                   0     33 156 K
+svchost.exe                   4300 Services                   0     19 100 K
+svchost.exe                   4392 Services                   0     25 812 K
+ServiceCoordinator.exe        4508 Services                   0      7 244 K
+svchost.exe                   4676 Services                   0     21 588 K
+svchost.exe                   5020 Services                   0      8 912 K
+svchost.exe                   4536 Services                   0     24 952 K
+svchost.exe                   5132 Services                   0     20 904 K
+spoolsv.exe                   5428 Services                   0     19 072 K
+svchost.exe                   5524 Services                   0     24 864 K
+unsecapp.exe                  5716 Services                   0     10 792 K
+svchost.exe                   5760 Services                   0      9 540 K
+svchost.exe                   5828 Services                   0     10 232 K
+WmiPrvSE.exe                  5880 Services                   0     17 912 K
+svchost.exe                   5556 Services                   0     12 132 K
+AmdPpkgSvc.exe                6180 Services                   0      7 564 K
+ETDService.exe                6188 Services                   0      8 192 K
+GameInputRedistService.ex     6196 Services                   0     15 904 K
+DtsApo4Service.exe            6204 Services                   0     22 088 K
+svchost.exe                   6212 Services                   0     47 744 K
+svchost.exe                   6220 Services                   0     18 756 K
+RtkBtManServ.exe              6228 Services                   0      9 064 K
+RtkAudUService64.exe          6236 Services                   0     26 504 K
+nvcontainer.exe               6244 Services                   0     42 132 K
+OfficeClickToRun.exe          6280 Services                   0     48 704 K
+svchost.exe                   6288 Services                   0     40 028 K
+MpDefenderCoreService.exe     6296 Services                   0     26 908 K
+svchost.exe                   6308 Services                   0     11 340 K
+svchost.exe                   6316 Services                   0      7 204 K
+vmware-authd.exe              6344 Services                   0     13 328 K
+svchost.exe                   6356 Services                   0     15 268 K
+vmware-usbarbitrator64.ex     6412 Services                   0     14 772 K
+vmnat.exe                     6428 Services                   0      8 296 K
+vmnetdhcp.exe                 6436 Services                   0      6 276 K
+svchost.exe                   6448 Services                   0     30 088 K
+XboxService.exe               6464 Services                   0     11 776 K
+MsMpEng.exe                   6472 Services                   0    266 848 K
+svchost.exe                   6500 Services                   0     17 208 K
+svchost.exe                   7552 Services                   0      9 192 K
+WUDFHost.exe                  7112 Services                   0      7 192 K
+svchost.exe                   7376 Services                   0     26 856 K
+svchost.exe                   7236 Services                   0     36 896 K
+AggregatorHost.exe            8344 Services                   0     11 896 K
+gamingservices.exe            8560 Services                   0     50 096 K
+svchost.exe                   8572 Services                   0     10 068 K
+gamingservicesnet.exe         8612 Services                   0     12 884 K
+svchost.exe                   9496 Services                   0     27 008 K
+DefenderAiPlatformHost.ex    10220 Services                   0      5 940 K
+svchost.exe                   8180 Services                   0     26 812 K
+svchost.exe                  10604 Services                   0     11 552 K
+svchost.exe                  11172 Services                   0      5 860 K
+svchost.exe                  11848 Services                   0     16 712 K
+svchost.exe                  12164 Services                   0     58 340 K
+NisSrv.exe                   15048 Services                   0     14 212 K
+SearchIndexer.exe            15020 Services                   0     35 252 K
+svchost.exe                  16540 Services                   0      9 196 K
+svchost.exe                  17888 Services                   0     16 424 K
+SecurityHealthService.exe    17732 Services                   0     26 556 K
+svchost.exe                  17484 Services                   0     29 316 K
+svchost.exe                  19248 Services                   0     16 792 K
+svchost.exe                   3988 Services                   0     10 696 K
+svchost.exe                  19352 Services                   0     27 252 K
+svchost.exe                  18584 Services                   0     28 844 K
+svchost.exe                  20756 Services                   0     16 668 K
+svchost.exe                   6792 Services                   0     23 876 K
+svchost.exe                   6564 Services                   0     13 416 K
+svchost.exe                  21156 Services                   0     13 036 K
+RvControlSvc.exe              7108 Services                   0     26 384 K
+svchost.exe                   4200 Services                   0     14 268 K
+svchost.exe                  18740 Services                   0      9 612 K
+svchost.exe                  18160 Services                   0     20 312 K
+svchost.exe                  25308 Services                   0     11 112 K
+svchost.exe                  24716 Services                   0     10 624 K
+svchost.exe                   8728 Services                   0     13 108 K
+svchost.exe                  14092 Services                   0     14 060 K
+svchost.exe                  11344 Services                   0      7 308 K
+csrss.exe                    23524 Console                    2      8 496 K
+winlogon.exe                 22064 Console                    2     24 400 K
+fontdrvhost.exe              23056 Console                    2      9 644 K
+dwm.exe                      25484 Console                    2    197 680 K
+atieclxx.exe                  6164 Console                    2     21 404 K
+NVDisplay.Container.exe      23828 Console                    2     44 732 K
+nvcontainer.exe              20428 Console                    2     38 784 K
+amdpmfserviceuser.exe        23812 Console                    2      6 308 K
+ETDCtrl.exe                  21948 Console                    2     19 436 K
+conhost.exe                  22624 Console                    2      6 804 K
+DefenderSessionHelper.exe    10592 Console                    2      6 064 K
+nvcontainer.exe              20196 Console                    2     34 716 K
+nvcontainer.exe              16752 Console                    2     75 856 K
+sihost.exe                    3808 Console                    2     49 164 K
+svchost.exe                  17096 Console                    2     12 140 K
+svchost.exe                  23704 Console                    2     32 160 K
+svchost.exe                  22884 Console                    2     11 936 K
+svchost.exe                  22024 Console                    2     43 492 K
+taskhostw.exe                 9348 Console                    2     21 300 K
+explorer.exe                 23128 Console                    2    415 116 K
+CrossDeviceResume.exe        16156 Console                    2     43 768 K
+svchost.exe                  15656 Console                    2     27 828 K
+SearchHost.exe               22268 Console                    2    119 612 K
+StartMenuExperienceHost.e    12252 Console                    2    131 024 K
+WidgetBoard.exe               6800 Console                    2     30 200 K
+nvsphelper64.exe             22976 Console                    2     17 288 K
+NVIDIA Overlay.exe           17184 Console                    2    139 524 K
+RuntimeBroker.exe            15960 Console                    2     63 656 K
+svchost.exe                  12660 Console                    2     27 028 K
+msedgewebview2.exe            8492 Console                    2    110 936 K
+msedgewebview2.exe           20340 Console                    2     12 472 K
+NVIDIA Overlay.exe           19692 Console                    2     42 924 K
+NVIDIA Overlay.exe            2332 Console                    2     37 528 K
+RtkAudUService64.exe          7764 Console                    2     18 312 K
+NVIDIA Overlay.exe           14844 Console                    2     23 292 K
+msedgewebview2.exe           13484 Console                    2     40 848 K
+msedgewebview2.exe           12440 Console                    2     47 896 K
+msedgewebview2.exe           11244 Console                    2     19 196 K
+msedgewebview2.exe           13756 Console                    2     74 064 K
+NVIDIA Overlay.exe           12992 Console                    2     70 216 K
+SecurityHealthSystray.exe     5536 Console                    2     13 624 K
+ctfmon.exe                   12768 Console                    2     37 112 K
+TabTip.exe                   21324 Console                    2     60 740 K
+RtkAudUService64.exe          6848 Console                    2     19 404 K
+TextInputHost.exe             8532 Console                    2     79 732 K
+svchost.exe                   5496 Console                    2     15 996 K
+svchost.exe                  22704 Console                    2     15 624 K
+vmware-tray.exe              19544 Console                    2     14 832 K
+steam.exe                    17372 Console                    2     93 476 K
+steamwebhelper.exe           18508 Console                    2    149 232 K
+steamservice.exe              1824 Services                   0     13 896 K
+steamwebhelper.exe           23632 Console                    2     49 892 K
+steamwebhelper.exe           22208 Console                    2     31 992 K
+steamwebhelper.exe            6624 Console                    2     20 112 K
+steamwebhelper.exe           15596 Console                    2    105 044 K
+figma_agent.exe               5212 Console                    2     22 596 K
+RadeonSoftware.exe            9788 Console                    2     51 200 K
+parbloDriver.exe             20684 Console                    2     57 252 K
+RvRvpnGui.exe                 8796 Console                    2     39 452 K
+cncmd.exe                    20556 Console                    2      9 216 K
+AMDRSServ.exe                 9340 Console                    2     27 264 K
+amdow.exe                    18612 Console                    2      2 640 K
+AMDRSSrcExt.exe              18604 Console                    2     59 012 K
+chrome.exe                   13828 Console                    2    283 828 K
+chrome.exe                   16172 Console                    2      9 516 K
+chrome.exe                   10516 Console                    2    143 676 K
+chrome.exe                    9208 Console                    2     54 872 K
+chrome.exe                   14172 Console                    2     18 752 K
+chrome.exe                   12188 Console                    2    114 732 K
+chrome.exe                   12424 Console                    2     16 740 K
+WhatsApp.Root.exe             8784 Console                    2    259 800 K
+RuntimeBroker.exe             3340 Console                    2     15 632 K
+steamwebhelper.exe           12624 Console                    2     81 180 K
+MicrosoftEdgeUpdate.exe      20888 Services                   0      4 952 K
+WidgetService.exe            24644 Console                    2     25 404 K
+MicrosoftStartFeedProvide     3260 Console                    2     38 752 K
+ShellExperienceHost.exe       9896 Console                    2     72 368 K
+RuntimeBroker.exe            10320 Console                    2     26 392 K
+msedgewebview2.exe           21308 Console                    2     60 784 K
+msedgewebview2.exe            5912 Console                    2     13 288 K
+msedgewebview2.exe            6480 Console                    2     55 092 K
+msedgewebview2.exe            7020 Console                    2     21 504 K
+msedgewebview2.exe           24548 Console                    2      1 252 K
+msedgewebview2.exe           11920 Console                    2      5 112 K
+svchost.exe                   8896 Console                    2     25 156 K
+chrome.exe                   17056 Console                    2    176 632 K
+ApplicationFrameHost.exe     16296 Console                    2     46 128 K
+SystemSettings.exe            7844 Console                    2      3 116 K
+UserOOBEBroker.exe           14652 Console                    2     11 476 K
+chrome.exe                   21440 Console                    2     53 080 K
+backgroundTaskHost.exe        2216 Console                    2     54 004 K
+RuntimeBroker.exe            12752 Console                    2     30 828 K
+dllhost.exe                  19876 Console                    2     15 672 K
+cmd.exe                      14240 Console                    2      6 656 K
+conhost.exe                   2024 Console                    2      9 980 K
+OpenConsole.exe              10612 Console                    2     20 044 K
+WindowsTerminal.exe          16952 Console                    2     86 512 K
+msedgewebview2.exe           15364 Console                    2      4 684 K
+ShellHost.exe                13068 Console                    2     48 892 K
+chrome.exe                   19952 Console                    2    189 148 K
+chrome.exe                   18840 Console                    2     57 080 K
+chrome.exe                    9480 Console                    2     22 188 K
+WmiPrvSE.exe                  8592 Services                   0     18 920 K
+Notepad.exe                  10536 Console                    2    167 632 K
+chrome.exe                   25392 Console                    2     63 640 K
+chrome.exe                   15536 Console                    2    173 932 K
+chrome.exe                   16388 Console                    2    215 528 K
+svchost.exe                   9716 Services                   0     10 224 K
+smartscreen.exe               9388 Console                    2     13 524 K
+SearchProtocolHost.exe       25592 Services                   0     21 612 K
+SearchFilterHost.exe          9396 Services                   0     12 368 K
+SearchFilterHost.exe          4440 Services                   0     12 960 K
+Photos.exe                   20588 Console                    2    303 924 K
+Photos.exe                   16372 Console                    2    300 768 K
+svchost.exe                   9684 Services                   0     12 156 K
+chrome.exe                   13368 Console                    2     31 692 K
+SnippingTool.exe             12572 Console                    2    125 904 K
+Photos.exe                   24116 Console                    2    163 644 K
+chrome.exe                   14852 Console                    2    187 672 K
+SearchFilterHost.exe          3564 Services                   0     12 860 K
+DiagsCap.exe                 10760 Services                   0     30 828 K
+tasklist.exe                 15124 Console                    2     11 908 K
+
+---------- C:\DOJO\PROCS.TXT: 250
+===== #08 ===== 
+Notepad.exe                  21672 Console                    2    164 920 K
+===== #09 ===== 
+ERROR disk quota exceeded for user1 
+ERROR disk quota exceeded for user2 
+ERROR disk quota exceeded for user3 
+ERROR disk quota exceeded for user4 
+ERROR disk quota exceeded for user5 
+ERROR disk quota exceeded for user6 
+ERROR disk quota exceeded for user7 
+===== #10 ===== 
+11
+===== #11 ===== 
+Том в устройстве C не имеет метки.
+ Серийный номер тома: 127B-6B33
+
+ Содержимое папки C:\dojo\logs
+
+28.11.2026  18:45             1 071 app.log
+               1 файлов          1 071 байт
+
+ Содержимое папки C:\dojo\backup
+
+29.11.2026  14:27    <DIR>          .
+29.11.2026  14:20    <DIR>          ..
+28.11.2026  18:45             1 071 app.log
+               1 файлов          1 071 байт
+               2 папок  677 758 124 032 байт свободно
+
+===== #12 ===== 
+Не удается найти указанный файл.
+Ошибка во время обработки: dir.
+Не удается найти указанный файл.
+Ошибка во время обработки: C:\nothing-here.
+===== #13 ===== 
+gateway OK
+
+===== #14 ===== 
+1:INFO user1 login ok 
+10:INFO user10 login ok 
+11:INFO user11 login ok 
+12:INFO user12 login ok 
+13:INFO user13 login ok 
+14:INFO user14 login ok 
+15:INFO user15 login ok 
+16:INFO user16 login ok 
+17:INFO user17 login ok 
+18:INFO user18 login ok 
+19:INFO user19 login ok 
+31:ERROR disk quota exceeded for user1 
+38:WARN slow response for user1 
+===== #15 ===== 
+95 aidos
+88 dana
+79 timur
+72 zarina
+61 bekzat
+===== #16 ===== 
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+Secure System                  236 Services                   0     68 732 K
+Memory Compression            4056 Services                   0    697 944 K
+TouchpointAnalyticsClient     3816 Services                   0     79 368 K
+MsMpEng.exe                   6472 Services                   0    271 196 K
+svchost.exe                  12164 Services                   0     60 576 K
+dwm.exe                      25484 Console                    2    186 940 K
+nvcontainer.exe              16752 Console                    2     74 932 K
+explorer.exe                 23128 Console                    2    467 632 K
+SearchHost.exe               22268 Console                    2    123 604 K
+StartMenuExperienceHost.e    12252 Console                    2    160 320 K
+NVIDIA Overlay.exe           17184 Console                    2    138 756 K
+RuntimeBroker.exe            15960 Console                    2     63 004 K
+msedgewebview2.exe            8492 Console                    2    114 048 K
+msedgewebview2.exe           13756 Console                    2     84 404 K
+NVIDIA Overlay.exe           12992 Console                    2     66 976 K
+TabTip.exe                   21324 Console                    2     61 748 K
+TextInputHost.exe             8532 Console                    2     79 940 K
+steam.exe                    17372 Console                    2     93 200 K
+steamwebhelper.exe           18508 Console                    2    148 808 K
+steamwebhelper.exe           15596 Console                    2    102 904 K
+parbloDriver.exe             20684 Console                    2     57 012 K
+AMDRSSrcExt.exe              18604 Console                    2     58 992 K
+chrome.exe                   13828 Console                    2    256 308 K
+chrome.exe                   10516 Console                    2    265 924 K
+chrome.exe                    9208 Console                    2     55 704 K
+chrome.exe                   12188 Console                    2    100 504 K
+WhatsApp.Root.exe             8784 Console                    2    244 320 K
+steamwebhelper.exe           12624 Console                    2     99 152 K
+ShellExperienceHost.exe       9896 Console                    2     98 952 K
+msedgewebview2.exe           21308 Console                    2     57 912 K
+chrome.exe                   17056 Console                    2    172 780 K
+chrome.exe                   21440 Console                    2     52 372 K
+backgroundTaskHost.exe        2216 Console                    2     57 424 K
+WindowsTerminal.exe          16952 Console                    2    105 296 K
+chrome.exe                   19952 Console                    2    173 936 K
+chrome.exe                   25392 Console                    2     61 844 K
+chrome.exe                   15536 Console                    2    163 096 K
+chrome.exe                   16388 Console                    2    266 772 K
+Photos.exe                   20588 Console                    2    328 436 K
+Photos.exe                   16372 Console                    2    313 396 K
+SnippingTool.exe             12572 Console                    2    126 292 K
+Notepad.exe                  12476 Console                    2    177 668 K
+chrome.exe                   15396 Console                    2    107 168 K
+Photos.exe                   21160 Console                    2    159 024 K
+chrome.exe                    4528 Console                    2     73 396 K
+chrome.exe                   24984 Console                    2     69 308 K
+chrome.exe                    4192 Console                    2    324 372 K
+chrome.exe                   25596 Console                    2    224 892 K
+chrome.exe                     744 Console                    2     56 904 K
+===== #17 ===== 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1436
+  TCP    [::]:135               [::]:0                 LISTENING       1436
+INFO: No tasks are running which match the specified criteria.
+===== #18 =====
+ Обмен пакетами с dojo.test [127.0.0.1] с 32 байтами данных:
+Ответ от 127.0.0.1: число байт=32 время<1мс TTL=128
+
+Статистика Ping для 127.0.0.1:
+    Пакетов: отправлено = 1, получено = 1, потеряно = 0
+    (0% потерь)
+Приблизительное время приема-передачи в мс:
+    Минимальное = 0мсек, Максимальное = 0 мсек, Среднее = 0 мсек
+При проверке связи не удалось обнаружить узел dojo.test.
+Проверьте имя узла и повторите попытку.
+===== #19 ===== 
+C:\dojo\errors.txt 146
+C:\dojo\hosts.tmp 853
+C:\dojo\notes.txt 28
+C:\dojo\procs.txt 19670
+C:\dojo\scores.txt 51
+C:\dojo\backup\app.log 1071
+C:\dojo\logs\app.log 1071
+===== #20 ===== 
+run 1 exit code: 1
+run 2 exit code: 1
+run 3 exit code: 1
+run 4 exit code: 1
