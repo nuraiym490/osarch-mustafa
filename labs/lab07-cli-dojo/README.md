@@ -15,14 +15,12 @@ first of all i changed text file name to just output(temporarely) to work with i
 | 3 | Create C:\dojo\logs\old and C:\dojo\backup with one command | mkdir C:\dojo\logs\old C:\dojo\backup | 02:30 |
 | 4 | Create notes.txt with "dojo started" and the current time, one line |(echo dojo started & echo %time%) > C:\dojo\notes.txt | 04:10 |
 | 5 | Show the full path of the ping program | where ping | 05:01 |
-| 6 | Show only IPv4 address, default gateway and DNS from ipconfig | ipconfig | findstr /c:"IPv4" /c:"Default Gateway" /c:"DNS Servers" | 08:30 |
+| 6 | Show only IPv4 address, default gateway and DNS from ipconfig | `ipconfig | findstr /c:"IPv4" /c:"Default Gateway" /c:"DNS Servers"` | 08:30 |
 | 7 | Save the process list to procs.txt, print its line count |tasklist > C:\dojo\procs.txt
 find /c /v "" C:\dojo\procs.txt | 11:03 |
-| 8 | Start Notepad, find its PID, end it by PID |start notepad
-tasklist | findstr /i notepad
-taskkill /f /pid 10536 | 14:38 |
+| 8 | Start Notepad, find its PID, end it by PID |`start notepad tasklist | findstr /i notepad taskkill /f /pid 10536 `| 14:38 |
 | 9 | Print only the ERROR lines of app.log | findstr "ERROR" C:\dojo\logs\app.lo | 16:03 |
-| 10 | Print how many lines of `app.log` are not INFO lines | findstr /v "INFO" C:\dojo\logs\app.log | find /c /v ""| 18:34 |
+| 10 | Print how many lines of app.log are not INFO lines | findstr /v "INFO" C:\dojo\logs\app.log | find /c /v ""| 18:34 |
 | 11 | Copy app.log to backup, show the size of both copies with one dir | copy C:\dojo\logs\app.log C:\dojo\backup
 dir C:\dojo\logs\app.log C:\dojo\backup | 20:48 |
 | 12 | Run dir C:\nothing-here so nothing shows on screen and the error goes to errors.txt |type dir C:\nothing-here 2> C:\dojo\errors.txt
