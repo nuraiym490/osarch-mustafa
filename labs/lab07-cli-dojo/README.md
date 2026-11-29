@@ -27,7 +27,7 @@ first of all i changed text file name to just output(temporarely) to work with i
 | 15 | Print `scores.txt` sorted from highest to lowest | `sort /r C:\dojo\scores.txt` | 32:05 |
 | 16 | List only processes using more than 50 MB of memory | `tasklist /fi "memusage gt 51200"` | 36:30 |
 | 17 | Find the process listening on TCP port 135 (name, not just PID) | `netstat -ano \| findstr ":135 " \| findstr LISTENING`<br>`tasklist /svc /fi "pid eq 1436"` | 40:00 |
-| 18 | Make `dojo.test` resolve to 127.0.0.1, prove with ping, undo, prove again | `echo 127.0.0.1 dojo.test>> %SystemRoot%\System32\drivers\etc\hosts`<br>`ping -n 1 dojo.test`<br>`findstr /v /c:"dojo.test" %SystemRoot%\System32\drivers\etc\hosts > %TEMP%\hosts.new`<br>`copy /y %TEMP%\hosts.new %SystemRoot%\System32\drivers\etc\hosts`<br>`ipconfig /flushdns`<br>`ping -n 1 dojo.test` | 46:07 |
+| 18 | Make `dojo.test` resolve to 127.0.0.1, prove with ping, undo, prove again | echo 127.0.0.1 dojo.test >> C:\Windows\System32\drivers\etc\hosts ping -n 1 dojo.test findstr /v "dojo.test" C:\Windows\System32\drivers\etc\hosts > C:\dojo\hosts.tmp copy /y C:\dojo\hosts.tmp C:\Windows\System32\drivers\etc\hosts ipconfig /flushdns ping -n 1 dojo.test | 46:07 |
 | 19 | List every file under `C:\dojo` with path and size in bytes | `for /r C:\dojo %f in (*) do @echo %f %~zf` | 49:33|
 | 20 | Mirror `logs` to `backup\logs` with a log file; add file, mirror; delete it, mirror; mirror again; print exit codes | `robocopy C:\dojo\logs C:\dojo\backup\logs /MIR /LOG+:C:\dojo\robocopy.log echo run 1 exit code: %errorlevel% echo run 2 exit code: %errorlevel% echo run 3 exit code: %errorlevel% echo run 4 exit code: %errorlevel% | 58:44 |
 
