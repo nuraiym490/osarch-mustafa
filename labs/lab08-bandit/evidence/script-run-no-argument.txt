@@ -1,0 +1,8 @@
+$ ./scripts/bandit.sh
+error: level is missing
+usage: ./scripts/bandit.sh <level>
+exit code: 1
+$ ./scripts/bandit.sh abc
+error: level must be a number, got 'abc'
+usage: ./scripts/bandit.sh <level>
+exit code: 1
